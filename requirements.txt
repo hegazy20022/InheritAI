@@ -1,0 +1,19 @@
+# FastAPI & Server
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+
+# LangChain & RAG
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+chromadb
+sentence-transformers
+
+# Utilities
+python-docx
+pydantic
+python-dotenv

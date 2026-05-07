@@ -1,0 +1,17 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+
+.env
+
+
+chroma_db/
+
+
+.DS_Store
+Thumbs.db
